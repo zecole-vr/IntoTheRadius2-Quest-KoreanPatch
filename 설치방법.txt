@@ -1,40 +1,31 @@
-Into the Radius 2 Quest 한글패치 — 단일 EXE
-패치 v1.2.5 / Meta Quest · Standalone / 지원 게임 1.2.5 (483352)
-
-이 문서는 Windows PC용입니다. 휴대폰 설치는 설치방법_Android.txt를 참고하세요.
+Into the Radius 2 Quest 한글패치
+패치 v1.2.9 / Meta Quest 단독판 / 지원 게임 1.2.9 (494512)
 
 설치
-1. ITR2_Quest_v1.2.5.exe를 실행합니다. 압축을 풀 필요가 없습니다.
-2. Quest의 개발자 모드를 켜고 USB로 연결합니다.
-3. 헤드셋에서 USB 디버깅을 허용하고 게임을 완전히 종료합니다.
-4. 한글패치 설치 / 업데이트 버튼을 누릅니다.
-5. 완료 후 게임을 실행합니다. 한국어 선택은 필요하지 않습니다.
+1. ZECOLE VR 런처를 받아 실행합니다.
+   https://github.com/zecole-vr/zecole-launcher/releases/latest/download/ZECOLE_Launcher.exe
+2. 왼쪽 목록에서 Into the Radius 2를 고릅니다.
+3. Quest의 개발자 모드를 켜고 게임을 완전히 종료합니다.
+4. Quest를 PC에 USB로 연결하고 헤드셋에서 USB 디버깅을 허용합니다.
+5. 한글패치 설치 버튼을 누릅니다.
+6. 완료 후 게임을 실행합니다. 한국어를 따로 선택할 필요는 없습니다.
 
-Python 별도 설치는 필요 없습니다. ADB가 없으면 약관 동의 후 자동 다운로드합니다.
-Windows 10/11 64비트와 Microsoft Edge WebView2 Runtime이 필요합니다.
-WebView2 공식 안내: https://developer.microsoft.com/microsoft-edge/webview2/
+Windows 10/11 64비트 PC가 필요합니다.
 PC에 최소 12GiB, Quest에 최소 5GB 여유 공간을 확보해 주세요.
 
 복구
-같은 EXE를 실행하고 제거 · 원본 복구 버튼을 누릅니다. 세이브 진행 상황은 유지됩니다.
+런처에서 같은 게임을 고르고 원본 복구 버튼을 누릅니다. 세이브 진행 상황은 유지됩니다.
 백업·설치 기록: %LOCALAPPDATA%\ZECOLE\ITR2QuestPatch\userdata
-오류 로그: %LOCALAPPDATA%\ZECOLE\ITR2QuestPatch\logs
-EXE 파일을 옮기거나 다시 내려받아도 위 폴더의 기록과 백업은 유지됩니다.
-설치·복구 안내 창의 백업 폴더 열기로 확인할 수 있습니다.
-기존 ZIP 설치본의 userdata 백업은 자동 이전하지 않으므로 따로 보관해 주세요.
 
 게임 업데이트
 게임 버전이 바뀌면 해당 버전용 패치가 나올 때까지 이용할 수 없습니다.
-런처 실행 또는 다시 확인 버튼으로 최신 정식 버전을 확인합니다. 새 버전이 있으면 최신 설치본 받기를 눌러 다운로드 페이지를 열고 새 EXE를 받아 실행해 주세요. 기존 EXE가 자동으로 교체되지는 않습니다.
+새 패치가 나오면 런처가 알려 줍니다.
 
 번역 출처 및 제작
 https://github.com/refracta/itr2-ko PCVR 한글패치 제작자의 동의를 받아 번역 문자열을 사용하여 Quest 버전으로 제작했습니다. 도움에 감사드립니다.
 제작: VR 유튜브 크리에이터 제콜 (ZECOLE)
 https://www.youtube.com/@zecole
-https://github.com/zecole-vr/IntoTheRadius2-Quest-KoreanPatch
 
 폰트
 Noto Sans KR / Copyright 2014–2021 Adobe. Reserved Font Name: Source.
-SIL Open Font License 1.1. 전문은 licenses/NotoSansKR-OFL.txt에 포함되어 있습니다.
-런처에서는 Windows 시스템 글꼴을 사용하며 해당 글꼴 파일을 배포하지 않습니다.
-설치·복구 안내 창의 출처 · 라이선스 보기를 누르면 포함된 라이선스 전문을 열 수 있습니다.
+SIL Open Font License 1.1. 전문은 licenses/NotoSansKR-OFL.txt에 있습니다.
